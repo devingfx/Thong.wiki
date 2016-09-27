@@ -1,11 +1,19 @@
-# Getting started
+## Getting started
+
 [Install](Install)
+
 [Usage](Usage)
+
 [Create your templates](Create)
 
-# RulesSet definition
+
+## RulesSet definition
+
 [Structure](Structure)
+
 [Demo RulesSets](RulesSets)
 
-# Pro tips
+
+## Pro tips
+
 [Old browsers](Old-browsers)
